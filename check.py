@@ -90,7 +90,16 @@ def key_setup():
         if env_key == file_key:
             print("  note access key found")
         else:
-            print("  note access key saved. Open a NEW terminal (click + in the terminal panel), type cd robot, then codex")
+            # A codex background helper started before the key was saved still has the old (empty) key: stop it.
+            # The next `codex` starts a fresh one that has the key.
+            try:
+                import subprocess
+                subprocess.run(["pkill", "-f", "app-server-daemon"], capture_output=True, timeout=5)
+            except Exception:  # noqa: BLE001
+                pass
+            print("  note access key saved, but THIS terminal is old and has no key.")
+            print("       Quit codex if it is open (Ctrl+C twice), click + in the terminal panel for a NEW terminal,")
+            print("       then type: cd robot   and run python check.py again (it must say: access key found)")
     elif real(env_key):
         print("  note access key found")
     else:
