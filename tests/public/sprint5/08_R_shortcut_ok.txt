@@ -1,0 +1,6 @@
+; sprint5/08_R_shortcut_ok (public): The short way is R, the long way is fine. Do not give up: this catches a robot that says no route as soon as the short way is blocked.
+###########
+#S..R....D#
+###.###.###
+#.........#
+###########

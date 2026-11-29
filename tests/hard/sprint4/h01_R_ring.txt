@@ -1,0 +1,10 @@
+; sprint4/h01_R_ring (HARD): The destination is inside a ring of R. The gap is on the far side.
+###############
+#S............#
+#.....RRRRR...#
+#.....R...R...#
+#.....R.D.R...#
+#.....R.......#
+#.....RRRRR...#
+#.............#
+###############

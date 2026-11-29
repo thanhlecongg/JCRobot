@@ -1,0 +1,19 @@
+; sprint1/h02_tall_column_up (HARD): A column one cell wide, going up.
+###
+#D#
+#.#
+#.#
+#.#
+#.#
+#.#
+#.#
+#.#
+#.#
+#.#
+#.#
+#.#
+#.#
+#.#
+#.#
+#S#
+###

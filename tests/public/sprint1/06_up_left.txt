@@ -1,0 +1,7 @@
+; sprint1/06_up_left (public): Destination up and to the left.
+##########
+#D.......#
+#........#
+#........#
+#.......S#
+##########

@@ -1,0 +1,6 @@
+; sprint1/07_next_door (public): Start right next to the destination.
+######
+#....#
+#.SD.#
+#....#
+######

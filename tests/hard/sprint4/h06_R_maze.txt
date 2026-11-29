@@ -1,0 +1,12 @@
+; sprint4/h06_R_maze (HARD): A maze whose walls are R.
+#####################
+#SR.................#
+#.R.RRRRRRRRRRRRRRR.#
+#.R.........R.......#
+#.RRRRRRRRRRR.RRRRR.#
+#...R.......R.R...R.#
+#RR.R.RRRRR.R.RRR.R.#
+#.R...R.....R...R.R.#
+#.RRRRR.RRRRRRR.R.R.#
+#...............R..D#
+#####################

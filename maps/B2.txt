@@ -1,0 +1,6 @@
+; B2: the shortcut goes through a restricted area (R). There is a longer way around.
+##########
+#S.RRR..D#
+#........#
+#........#
+##########

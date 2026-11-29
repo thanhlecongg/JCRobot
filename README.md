@@ -1,0 +1,46 @@
+# Your robot project (workshop day)
+
+You already set up your laptop before the workshop (the **environment** folder, the one with `check_env.py`). Today you put this project **inside that folder** and use the same box.
+
+## Open it (first time, about 5 minutes)
+1. Docker Desktop must say **Engine running**.
+2. VS Code → **File → Open Recent** (or Open Folder…) → your **environment** folder (the one with `check_env.py`) → **Reopen in Container**. Wait until the bottom-left shows **Dev Container**.
+3. Your instructor or TA gives you an **access key**. In the Explorer, open **`.env`** in the environment folder (next to `check_env.py`), replace `paste-your-key-here` with your key, and **Save**.
+4. `Ctrl+Shift+P` (Mac: `Cmd+Shift+P`) → **Dev Containers: Rebuild Container**. The key only loads now (about 1 minute).
+5. Terminal → **Terminal → New Terminal**, then type:
+   ```
+   git clone https://github.com/thanhlecongg/JCRobot.git robot
+   cd robot
+   python check.py
+   ```
+   You must see `note access key found` and `All checks passed`.
+
+**Every new terminal starts in the environment folder. Always type `cd robot` first**, before `codex`, `python run.py` or `pytest`.
+
+## Every day work (inside `robot`)
+| Do this | How |
+|---|---|
+| Go to the project | Terminal → `cd robot` (once per new terminal) |
+| Find a prompt to copy | Open **robot/PROMPTS.md** (Explorer) → copy the prompt the slide names (P1, P2, …) → paste into `codex`, fill the `___` |
+| Start the coding agent | Terminal → `codex` (from the `robot` folder). Type your request and press Enter. It asks you to approve changes: read, then choose Yes or No. Quit with `Ctrl+C` twice (or `/quit`). |
+| Check setup | Terminal → `python check.py` |
+| Run a map | Terminal → `python run.py maps/A1.txt --replay` (GIF appears in `robot/out/`; click it to watch) |
+| Run all tests | Terminal → `python -m pytest -q` |
+| See what the agent changed | Source Control icon (left bar) → the **robot** repository → click a file to see the difference |
+| Undo a change | Source Control → ... Discard Changes (or ask a TA) |
+| Save a checkpoint | Source Control → type the feature name → **Commit** |
+
+## Your tests (`tests/test_template.py`)
+| Group | Where | How to turn it on |
+|---|---|---|
+| Public tests, 8 per sprint | `tests/public/sprint1/` … `tests/public/sprint6/` (+ the classics `maps/A1.txt` …) | Change `SPRINT = 1` to the sprint you are in. All earlier sprints keep running. |
+| HARD tests, 4–8 per sprint | `tests/hard/sprint1/` … `tests/hard/sprint6/` | When your teacher says so: `HARD = [1]`, later `HARD = [1, 2]` … (see `tests/hard/README.md`) |
+| Your own maps | `maps/mine*.txt` | Add a row to `MY_CASES` (prompt **P5**). Write the expected result first. |
+
+From Sprint 3 on: **make maps of your own that you think will break the robot** (prompt **P8**, or type them yourself). If one breaks it, you found a bug: P9, then P14.
+
+Edit `controller.py` **through the agent** (it will ask you to approve changes: read them first). Maps are in `maps/`. Your private key lives in `.env` in the environment folder: never share it, photograph it, or upload it. Commit after every good step: a commit is your undo button.
+
+## Other ways to open it
+- **No environment folder?** Clone or download this repository anywhere, open the folder itself in VS Code and choose **Reopen in Container** (it has its own `.devcontainer`). Then the key goes in **this** folder's `.env`.
+- **Windows: do not use OneDrive or Desktop.**

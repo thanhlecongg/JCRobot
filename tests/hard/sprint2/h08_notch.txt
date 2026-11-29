@@ -1,0 +1,7 @@
+; sprint2/h08_notch (HARD): An odd-shaped room: a corner is cut off. Going straight towards D runs into the wall.
+##########
+#S.......#
+#........#
+#....#####
+#.......D#
+##########

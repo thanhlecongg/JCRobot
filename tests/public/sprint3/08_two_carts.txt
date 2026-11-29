@@ -1,0 +1,6 @@
+; sprint3/08_two_carts (public): Two carts in a corridor.
+#############
+#S....O.....#
+#...........#
+#.....O....D#
+#############

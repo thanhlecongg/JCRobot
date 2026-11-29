@@ -1,0 +1,5 @@
+; sprint1/04_left (public): Destination to the LEFT of the start.
+############
+#D........S#
+#..........#
+############

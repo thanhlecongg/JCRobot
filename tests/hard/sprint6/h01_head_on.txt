@@ -1,0 +1,7 @@
+; sprint6/h01_head_on (HARD): A student walks TOWARDS the robot in a one-cell corridor. The only safe place is the bottom of the side pocket (2 cells deep): wait there until the student has passed.
+################
+#S............D#
+###.############
+###.############
+################
+person 13 1 -1 0 12

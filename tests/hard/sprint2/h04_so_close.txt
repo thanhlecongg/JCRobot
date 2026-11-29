@@ -1,0 +1,8 @@
+; sprint2/h04_so_close (HARD): The destination is right behind a wall.
+#############
+#....S#D....#
+#.....#.....#
+#.....#.....#
+#.....#.....#
+#...........#
+#############

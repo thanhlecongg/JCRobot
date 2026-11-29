@@ -1,0 +1,8 @@
+; sprint3/07_cart_in_door (public): A cart blocks the near door. Use the other one.
+#############
+#S....#.....#
+#.....O.....#
+#.....#....D#
+#.....#.....#
+#...........#
+#############

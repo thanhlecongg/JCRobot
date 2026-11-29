@@ -1,0 +1,7 @@
+; sprint2/04_zigzag (public): Walls that make the robot zigzag.
+#############
+#S..#...#...#
+#...#.#.#.#.#
+#...#.#.#.#.#
+#.....#...#D#
+#############

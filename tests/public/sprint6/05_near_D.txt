@@ -1,0 +1,9 @@
+; sprint6/05_near_D (public): A student paces next to the destination.
+############
+#..........#
+#..........#
+#S........D#
+#..........#
+#..........#
+############
+person 10 1 0 1 1

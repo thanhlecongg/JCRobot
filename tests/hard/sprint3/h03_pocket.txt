@@ -1,0 +1,8 @@
+; sprint3/h03_pocket (HARD): The destination sits in a pocket of carts that opens on the far side.
+############
+#S.........#
+#....OOOO..#
+#....O.D...#
+#....OOOO..#
+#..........#
+############

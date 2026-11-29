@@ -1,0 +1,6 @@
+; sprint4/05_R_by_S (public): R right next to the start.
+###########
+#SRRR.....#
+#.........#
+#........D#
+###########

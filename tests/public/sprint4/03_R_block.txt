@@ -1,0 +1,8 @@
+; sprint4/03_R_block (public): A block of R in the middle.
+#############
+#...........#
+#...RRRRR...#
+#S..RRRRR..D#
+#...RRRRR...#
+#...........#
+#############

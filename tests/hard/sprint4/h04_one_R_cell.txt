@@ -1,0 +1,7 @@
+; sprint4/h04_one_R_cell (HARD): One R cell on the straight corridor. The legal way loops round.
+#####################
+#S.R...............D#
+#.#################.#
+#.#################.#
+#...................#
+#####################

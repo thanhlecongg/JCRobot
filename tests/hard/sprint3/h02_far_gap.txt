@@ -1,0 +1,6 @@
+; sprint3/h02_far_gap (HARD): The destination is just below, but the only gap is far away.
+######################
+#S...................#
+#OOOOOOOOOOOOOOOOOOO.#
+#D...................#
+######################

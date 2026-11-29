@@ -1,0 +1,9 @@
+; sprint6/h03_person_on_D (HARD): A student walks back and forth across the destination.
+##############
+#............#
+#............#
+#S..........D#
+#............#
+#............#
+##############
+person 12 1 0 1 4

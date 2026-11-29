@@ -1,0 +1,6 @@
+; sprint1/02_right (public): Destination straight to the right.
+##############
+#............#
+#S..........D#
+#............#
+##############

@@ -1,0 +1,8 @@
+; sprint2/06_corridor (public): A narrow corridor with turns.
+###########
+#S..#######
+###.#######
+###.....###
+#######.###
+#######..D#
+###########

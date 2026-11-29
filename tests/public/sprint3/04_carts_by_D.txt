@@ -1,0 +1,7 @@
+; sprint3/04_carts_by_D (public): Carts next to the destination.
+##########
+#S.......#
+#........#
+#......O.#
+#.....OD.#
+##########

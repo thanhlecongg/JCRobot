@@ -1,0 +1,7 @@
+; B3: the destination is walled off. There is no route.
+##########
+#S...#...#
+#....#...#
+#....#..D#
+#....#...#
+##########

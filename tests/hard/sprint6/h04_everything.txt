@@ -1,0 +1,10 @@
+; sprint6/h04_everything (HARD): Walls, carts, R and two students together.
+################
+#S.....#.......#
+#..O...#..RRR..#
+#..O.......R...#
+#..O...#...R..D#
+#......#.......#
+################
+person 8 1 0 1 4
+person 4 5 1 0 2

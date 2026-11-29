@@ -1,0 +1,9 @@
+; sprint6/04_cross_at_start (public): A student crosses right in front of the start.
+############
+###.########
+###.########
+#S........D#
+###.########
+###.########
+############
+person 3 1 0 1 4

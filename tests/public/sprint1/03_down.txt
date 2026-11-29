@@ -1,0 +1,9 @@
+; sprint1/03_down (public): Destination straight down.
+#####
+#.S.#
+#...#
+#...#
+#...#
+#...#
+#.D.#
+#####

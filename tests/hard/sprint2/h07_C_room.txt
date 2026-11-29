@@ -1,0 +1,9 @@
+; sprint2/h07_C_room (HARD): A C-shaped room. Going straight towards D hits the edge of the room.
+###########
+#S........#
+#.........#
+#######...#
+#######...#
+#.........#
+#D........#
+###########

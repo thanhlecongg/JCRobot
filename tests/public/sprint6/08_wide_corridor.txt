@@ -1,0 +1,7 @@
+; sprint6/08_wide_corridor (public): A student walks towards you on the far side of a wide corridor. No need to stop: this catches a robot that is TOO careful (it waits until time runs out).
+################
+#..............#
+#..............#
+#S............D#
+################
+person 14 1 -1 0 13

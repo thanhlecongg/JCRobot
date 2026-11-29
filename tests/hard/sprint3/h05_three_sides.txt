@@ -1,0 +1,8 @@
+; sprint3/h05_three_sides (HARD): Carts on three sides of the destination. The open side faces away.
+#############
+#...........#
+#..OOO......#
+#...DO.....S#
+#..OOO......#
+#...........#
+#############

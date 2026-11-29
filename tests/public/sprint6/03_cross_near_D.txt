@@ -1,0 +1,9 @@
+; sprint6/03_cross_near_D (public): A student crosses the corridor just before the destination.
+############
+########.###
+########.###
+#S.........D#
+########.###
+########.###
+############
+person 8 1 0 1 4

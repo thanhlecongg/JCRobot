@@ -1,0 +1,8 @@
+; sprint6/07_parallel_walker (public): A student walks along the far wall. No need to wait: this catches a robot that is TOO careful (it waits until time runs out).
+##############
+#............#
+#............#
+#S..........D#
+#............#
+##############
+person 1 1 1 0 11

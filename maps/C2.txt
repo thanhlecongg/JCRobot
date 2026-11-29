@@ -1,0 +1,10 @@
+; C2: a busy hall. Two students cross the robot's route at different times.
+############
+#..........#
+#..........#
+#S........D#
+#..........#
+#..........#
+############
+person 4 1 0 1 4
+person 8 5 0 -1 4

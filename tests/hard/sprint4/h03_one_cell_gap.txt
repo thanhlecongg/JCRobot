@@ -1,0 +1,7 @@
+; sprint4/h03_one_cell_gap (HARD): Two R areas with a gap one cell wide.
+#############
+#S..........#
+#RRRRR.RRRRR#
+#...........#
+#..........D#
+#############

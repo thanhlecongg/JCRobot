@@ -1,0 +1,8 @@
+; sprint4/02_R_strip (public): A strip of R with a gap at the bottom.
+############
+#S...R.....#
+#....R.....#
+#....R....D#
+#....R.....#
+#..........#
+############

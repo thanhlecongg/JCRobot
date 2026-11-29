@@ -1,0 +1,11 @@
+; C1: a crossroads. A student walks up and down the side corridor and crosses the robot's route.
+; Wait for them to pass. Never end a step on a person or right next to one.
+###########
+#####.#####
+#####.#####
+#S.......D#
+#####.#####
+#####.#####
+#####.#####
+###########
+person 5 6 0 -1 5

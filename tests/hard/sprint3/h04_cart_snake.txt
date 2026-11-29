@@ -1,0 +1,10 @@
+; sprint3/h04_cart_snake (HARD): A snake made of carts.
+#################
+#S..............#
+#OOOOOOOOOOOOOO.#
+#...............#
+#.OOOOOOOOOOOOOO#
+#...............#
+#OOOOOOOOOOOOOO.#
+#D..............#
+#################

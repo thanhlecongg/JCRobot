@@ -1,0 +1,5 @@
+; sprint4/06_R_corridor (public): The short corridor is all R. Take the long one.
+##############
+#SRRRRRRRRRRD#
+#............#
+##############

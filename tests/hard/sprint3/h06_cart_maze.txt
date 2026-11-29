@@ -1,0 +1,12 @@
+; sprint3/h06_cart_maze (HARD): A maze made of carts.
+#####################
+#SO.........O.......#
+#.OOO.OOOOO.O.OOOOO.#
+#.O...O.....O...O...#
+#.O.OOO.OOOOOOOOO.O.#
+#.O...O...........O.#
+#.OOO.OOOOOOOOOOOOO.#
+#.....O.....O...O...#
+#OOOOOO.O.OOO.O.O.OO#
+#.......O.....O....D#
+#####################

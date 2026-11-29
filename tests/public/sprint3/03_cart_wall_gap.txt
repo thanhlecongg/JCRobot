@@ -1,0 +1,8 @@
+; sprint3/03_cart_wall_gap (public): A line of carts with a gap on the right.
+###########
+#S........#
+#.........#
+#OOOOOOO..#
+#.........#
+#........D#
+###########

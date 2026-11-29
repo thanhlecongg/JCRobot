@@ -1,0 +1,7 @@
+; B1: an obstacle (a parked cart, O) sits on the obvious route to the destination.
+##########
+#S.......#
+#.......O#
+#........#
+#.......D#
+##########

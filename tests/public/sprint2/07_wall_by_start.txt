@@ -1,0 +1,7 @@
+; sprint2/07_wall_by_start (public): A wall right next to the start.
+##########
+#S#......#
+#.#......#
+#.#......#
+#.......D#
+##########

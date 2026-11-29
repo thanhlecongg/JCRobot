@@ -1,0 +1,8 @@
+; sprint4/04_R_by_D (public): R on three sides of the destination.
+############
+#S.........#
+#.......R..#
+#......RD..#
+#.......R..#
+#..........#
+############
