@@ -54,7 +54,7 @@ Also say which earlier tests could be affected by this change.
 
 ## Keep things safe
 - These are the rules for the FINISHED robot. Build each one only in the sprint when the student asks for it. Once a rule is built, never weaken or remove it without a WARNING (see "WARN ABOUT CONSEQUENCES").
-- Never read, print, copy or change any `.env` file (here or in the folder above: the key usually lives in `../.env`). It holds a private key.
+- Never read, print, copy or change any `.env` file (`.env` in this folder holds the student's private key; there may be one in the folder above too). Never print the `OPENROUTER_API_KEY` variable.
 - Do not install packages, use the network, or touch files outside this folder.
 - Keep the robot safe: it must never enter walls, carts (O) or restricted cells (R). If there is no allowed route, it should say why and give up (`no_route`), not break a rule.
 - People (Sprint 6 maps): the robot must never end a step on a person or right next to one; it can wait or step aside.

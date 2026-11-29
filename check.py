@@ -44,16 +44,66 @@ def t_agent():
     assert shutil.which("codex"), "codex not found"
 
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+ENV_FILE = os.path.join(HERE, ".env")
+BASHRC = os.path.expanduser("~/.bashrc")
+MARK = "# robot workshop: load the access key from"
+
+
+def read_key(path):
+    """The key written in a .env file (never printed)."""
+    try:
+        for line in open(path, encoding="utf-8"):
+            if line.strip().startswith("OPENROUTER_API_KEY="):
+                return line.split("=", 1)[1].strip().strip("\"'")
+    except OSError:
+        pass
+    return ""
+
+
+def real(k):
+    return bool(k) and not k.startswith("paste") and len(k) > 20
+
+
+def key_setup():
+    """Students paste the key into robot/.env. Every NEW terminal then loads it: no Rebuild needed."""
+    if not os.path.exists(ENV_FILE):
+        try:
+            with open(ENV_FILE, "w", encoding="utf-8") as f:
+                f.write("OPENROUTER_API_KEY=paste-your-key-here\n")
+        except OSError:
+            pass
+    file_key = read_key(ENV_FILE)
+    env_key = os.environ.get("OPENROUTER_API_KEY", "")
+    if real(file_key):
+        try:
+            text = open(BASHRC, encoding="utf-8").read() if os.path.exists(BASHRC) else ""
+            if f"{MARK} {ENV_FILE}" not in text:
+                with open(BASHRC, "a", encoding="utf-8") as f:
+                    f.write(f"\n{MARK} {ENV_FILE}\n"
+                            f"[ -f \"{ENV_FILE}\" ] && export OPENROUTER_API_KEY=\"$(sed -n 's/^OPENROUTER_API_KEY=//p' "
+                            f"\"{ENV_FILE}\" | head -1 | tr -d '\\r\"[:space:]')\"\n")
+        except OSError:
+            pass
+        if not file_key.startswith("sk-or-"):
+            print("  note the key in robot/.env does not start with sk-or- : check you pasted all of it")
+        if env_key == file_key:
+            print("  note access key found")
+        else:
+            print("  note access key saved. Open a NEW terminal (click + in the terminal panel), type cd robot, then codex")
+    elif real(env_key):
+        print("  note access key found")
+    else:
+        print("  note no access key yet: open robot/.env (Explorer), replace paste-your-key-here with your key,"
+              " Save, then run python check.py again")
+
+
 print("Running checks...")
 step("MiniGrid imports", t_import)
 step("Sample robot delivers a parcel and a replay is drawn", t_run)
 step("Can write to your project folder", t_write)
 step("Coding agent is installed", t_agent)
-key = os.environ.get("OPENROUTER_API_KEY", "")
-if not key or key.startswith("paste"):
-    print("  note no access key yet (fine for now; you get it on the day, then paste it into the .env file)")
-else:
-    print("  note access key found")
+key_setup()
 
 if problems:
     print("\nSomething is not right:", ", ".join(problems), "\nTake a screenshot and send it to the instructors.")

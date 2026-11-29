@@ -5,15 +5,15 @@ You already set up your laptop before the workshop (the **environment** folder, 
 ## Open it (first time, about 5 minutes)
 1. Docker Desktop must say **Engine running**.
 2. VS Code → **File → Open Recent** (or Open Folder…) → your **environment** folder (the one with `check_env.py`) → **Reopen in Container**. Wait until the bottom-left shows **Dev Container**.
-3. Your instructor or TA gives you an **access key**. In the Explorer, open **`.env`** in the environment folder (next to `check_env.py`), replace `paste-your-key-here` with your key, and **Save**.
-4. `Ctrl+Shift+P` (Mac: `Cmd+Shift+P`) → **Dev Containers: Rebuild Container**. The key only loads now (about 1 minute).
-5. Terminal → **Terminal → New Terminal**, then type:
+3. Terminal → **Terminal → New Terminal**, then type:
    ```
    git clone https://github.com/thanhlecongg/JCRobot.git robot
    cd robot
    python check.py
    ```
-   You must see `note access key found` and `All checks passed`.
+   This creates the file **`robot/.env`** for your key.
+4. Your instructor or TA gives you an **access key**. In the Explorer, open **`robot/.env`**, replace `paste-your-key-here` with your key, and **Save**.
+5. Run `python check.py` again. It says `note access key saved`. Click **+** in the terminal panel to open a NEW terminal, type `cd robot`, and run `python check.py` once more: you must see `note access key found` and `All checks passed`.
 
 **Every new terminal starts in the environment folder. Always type `cd robot` first**, before `codex`, `python run.py` or `pytest`.
 
@@ -39,8 +39,8 @@ You already set up your laptop before the workshop (the **environment** folder, 
 
 From Sprint 3 on: **make maps of your own that you think will break the robot** (prompt **P8**, or type them yourself). If one breaks it, you found a bug: P9, then P14.
 
-Edit `controller.py` **through the agent** (it will ask you to approve changes: read them first). Maps are in `maps/`. Your private key lives in `.env` in the environment folder: never share it, photograph it, or upload it. Commit after every good step: a commit is your undo button.
+Edit `controller.py` **through the agent** (it will ask you to approve changes: read them first). Maps are in `maps/`. Your private key lives in `robot/.env` (Git never uploads this file): never share it, photograph it, or upload it. Commit after every good step: a commit is your undo button.
 
 ## Other ways to open it
-- **No environment folder?** Clone or download this repository anywhere, open the folder itself in VS Code and choose **Reopen in Container** (it has its own `.devcontainer`). Then the key goes in **this** folder's `.env`.
+- **No environment folder?** Clone or download this repository anywhere, open the folder itself in VS Code and choose **Reopen in Container** (it has its own `.devcontainer`). The key goes in the same `.env` file; run `python check.py` as above.
 - **Windows: do not use OneDrive or Desktop.**
