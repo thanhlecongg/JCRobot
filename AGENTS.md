@@ -67,7 +67,7 @@ Also say which earlier tests could be affected by this change.
 - Map symbols: `#` wall, `.` floor, `S` start, `D` destination, `O` cart (blocked), `R` restricted area. A line `person x y dx dy n` = a person who starts at column x, row y and walks n cells in direction (dx, dy), then back, forever.
 - People: `view.people_next` lists where people will be after this step; `view.too_close(x, y)` is True if cell (x, y) would be on a person or right next to one.
 - `tests/test_template.py`: the test table. `SPRINT` turns on the public tests of each sprint (`tests/public/cases.py`), `HARD` turns on the hard tests (`tests/hard/cases.py`), `MY_CASES` holds the student's own maps. The student changes `SPRINT` and `HARD` themselves.
-- `PROMPTS.md`: ready-made prompts the student copies (P1–P15). Do not change it unless asked.
-- `DESIGN.md`: the goal, the feature cards and the pair's notes (created from `DESIGN_TEMPLATE.md`). The feature cards were written by the teacher: one per sprint. Build ONLY the card of the sprint the student is in, and respect its "Not yet" line. Do not rewrite the cards.
+- `PROMPTS.md`: ready-made prompts the student copies (P1–P16). Do not change it unless asked.
+- `DESIGN.md`: the goal, the feature cards and the pair's notes (created from `DESIGN_TEMPLATE.md`). The STUDENTS write one feature card per sprint (the purpose line comes from the teacher). Build ONLY the card of the sprint the student is in, follow its Rules and Examples, and respect its "Not yet" line. If a card is vague or a rule cannot be tested, say so and ask ONE question instead of guessing. Do not rewrite a card unless the student asks.
 - `check.py` and `controller_sample.py`: the setup check and the tiny robot it uses. Not part of the student's robot.
 - Run a map with a replay: `python run.py maps/A1.txt --replay` (GIFs go to `out/`).

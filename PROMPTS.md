@@ -68,3 +68,6 @@ Make the smallest change in controller.py that fixes this for ANY map like it, n
 
 ## P15 · Stuck for a map idea? (Ask, only after you tried yourself)
 Read controller.py. Describe in words one kind of map where this robot would fail, and why. Do not write the map and do not edit any file.
+
+## P16 · Review our feature card (Ask, before you build)
+Read Feature card ___ in DESIGN.md. Check it against the checklist at the top of DESIGN.md: is anything vague, impossible to test, too big for one sprint, or missing from "Not yet"? List at most 3 problems, each with a better sentence. Do not edit any file.
