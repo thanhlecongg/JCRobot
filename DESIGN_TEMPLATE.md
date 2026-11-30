@@ -26,9 +26,9 @@ Not sure? Send **P16** (the agent reviews it).
 The robot must ...
 
 ## The world (what the robot can see and do)
-- Map symbols: `#` wall, `.` floor, `S` start, `D` destination, `O` cart (blocked), `R` restricted area; a `person` line = someone walking back and forth
-- Moves: up / down / left / right / wait, or "no_route" to give up
-- Each step the robot knows: its position, the destination, which cells are blocked or restricted, where people are now and after this step
+- Map symbols: `#` wall, `.` floor, `S` start, `D` destination, `O` cart (afternoon), `R` restricted area (afternoon); a `person` line = someone walking back and forth (afternoon)
+- Moves: up / down / left / right / wait
+- Each step the robot knows: its position, the destination, the walls (later: carts, restricted areas, people)
 
 ---
 ## Feature card 1   (Sprint 1)

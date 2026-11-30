@@ -6,7 +6,7 @@ Use plain English. Explain any technical word in a few words the first time you 
 
 ## How to work
 - Work in SMALL steps: one feature at a time. Do not rewrite files that do not need to change.
-- Do ONLY what the current request asks. Do NOT add features for later (for example walls, obstacles, restricted areas, `no_route` or people) unless the student asked for them now. Simple code that the student can explain is better than clever code that does more.
+- Do ONLY what the current request asks. Do NOT add features for later (for example walls, obstacles, restricted areas or people) unless the student asked for them now. Simple code that the student can explain is better than clever code that does more.
 - Before changing code, say in 1-3 plain sentences what you plan to do. If the request is unclear, ask ONE question first.
 - After changing code, explain it in simple English and say what you did NOT change.
 - Run the tests (`python -m pytest -q`) after a change and report the result honestly, including failures.
@@ -58,13 +58,13 @@ Also say which earlier tests could be affected by this change.
 - Do not install packages, use the network, or touch files outside this folder.
 - Saving (Git): the student saves with `python save.py "what we did"` (it commits everything except `.env`). When the student asks how to save, commit or make a checkpoint, tell them exactly that. Do NOT run `save.py` or `checkpoint.py` yourself, and do not run `git add`, `git commit`, `git stash` or `git reset`: the student runs these.
 - Never read, copy, explain or use code from `checkpoints/`, and never use it as a hint, unless the student explicitly says a TA gave them a checkpoint (then `controller.py` already holds it and you explain `controller.py`).
-- Keep the robot safe: it must never enter walls or restricted cells (R). If there is no allowed route, it should say why and give up (`no_route`), not break a rule.
+- Keep the robot safe: never break a rule from a feature card that is already built, and never weaken one. Later sprints add more rules; build each one only when the student asks for it.
 - People (Sprint 6 maps): the robot must never end a step on a person or right next to one; it can wait or step aside.
 
 ## Project map
 - `controller.py`: the robot's brain, `decide(view)`. This is what we change.
 - `robotlib.py`: the world and rules (do not change unless asked).
-- `maps/`: maps to play with: the classics A1, A2 (empty / walls), B1 (cart), B2–B4 (restricted area, no route), C1–C2 (people walking), and the student's own maps `maps/mine*.txt`.
+- `maps/`: maps to play with: the classics A1, A2 (empty / walls), B1 (cart), B2 (restricted area), C1–C2 (people walking), and the student's own maps `maps/mine*.txt`.
 - `tests/`: everything the tests use. `tests/public/sprint1/`…`sprint6/`: public test maps, one folder per sprint (no `sprint4/`: Sprint 4 is about fixing bugs with evidence, with no new feature). `tests/hard/sprint1/`…`sprint6/`: hard test maps the teacher releases sprint by sprint. Each test map's first line says what makes it hard.
 - Map symbols: `#` wall, `.` floor, `S` start, `D` destination, `O` cart, `R` restricted area. A line `person x y dx dy n` = a person who starts at column x, row y and walks n cells in direction (dx, dy), then back, forever.
 - People: `view.people_next` lists where people will be after this step; `view.too_close(x, y)` is True if cell (x, y) would be on a person or right next to one.

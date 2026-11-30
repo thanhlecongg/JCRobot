@@ -1,7 +1,0 @@
-; B4: the ONLY way to the destination goes through a restricted area (R). Correct behaviour: do not enter it, report no route.
-##########
-#S...#...#
-#....R...#
-#....#..D#
-#....#...#
-##########

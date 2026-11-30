@@ -1,4 +1,4 @@
-"""checkpoint.py - a rescue robot for a pair stuck at a dead end. Use it ONLY when a TA agrees.
+"""checkpoint.py - a rescue robot for a team stuck at a dead end. Use it ONLY when a TA agrees.
 
   python checkpoint.py 4     replace controller.py with a working robot for the START of Sprint 4
 
@@ -36,7 +36,8 @@ def main(args):
 
     save.say()
     save.say("Step 1: saving your own robot ...")
-    if not save.save(f"Before checkpoint {n} (our own robot)", show_log=False, quiet=True):
+    saved_own = save.save(f"Before checkpoint {n} (our own robot)", show_log=False, quiet=True)
+    if not saved_own:
         save.say("(Nothing new since your last save: it is already saved.)")
 
     save.say(f"Step 2: copying checkpoints/start_sprint{n}.py over controller.py ...")
@@ -44,21 +45,28 @@ def main(args):
     if not save.save(f"Checkpoint: start of Sprint {n} (from a TA)", show_log=False, quiet=True):
         save.say("(controller.py was already this checkpoint.)")
 
-    sprint = min(n, MAX_TEST_SPRINT)
+    if n == 3:
+        sprint = 2   # Sprint 3 starts with the students' own maps; SPRINT = 3 only after the map battle
+    elif n == 4:
+        sprint = 3   # Sprint 4 has no new tests
+    else:
+        sprint = min(n, MAX_TEST_SPRINT)
     save.say()
     save.say("Done! Next steps:")
     save.say(f"  1. Open tests/test_template.py and set  SPRINT = {sprint}  then save the file.")
     save.say("  2. Run the tests:  python -m pytest -q")
     if n == 3:
-        save.say("     (Make your own tricky maps first. After the map battle, SPRINT = 3: some of our example tricks should fail.)")
+        save.say("     (Keep SPRINT = 2 for now: make your own tricky maps first. After the map battle set SPRINT = 3:"
+                 " some of our example tricks should fail.)")
     elif n == 4:
         save.say("     (Sprint 4 adds no new tests: all tests should pass. Pick a bug from your own test table and fix it.)")
     elif n <= MAX_TEST_SPRINT:
         save.say(f"     (The Sprint {n} tests should fail: that is the part you build next.)")
     save.say("  3. Ask the agent: \"Explain the new controller.py as if I were 14. What does each part do?"
-             " Do not edit any file.\"  Make sure you BOTH understand it before you move on.")
-    save.say("  4. Want to see your own old robot? Run  python save.py --list  and look for"
-             f" \"Before checkpoint {n} (our own robot)\".")
+             " Do not edit any file.\"  Make sure everyone in your team understands it before you move on.")
+    if saved_own:
+        save.say("  4. Want to see your own old robot? Run  python save.py --list  and look for"
+                 f" \"Before checkpoint {n} (our own robot)\".")
     save.say()
     save.say("Your last 5 saves (newest first):")
     save.say(save.git("log", "-5", "--format=  %h  %ar  %s").stdout.rstrip())

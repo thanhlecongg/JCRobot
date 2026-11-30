@@ -9,18 +9,23 @@ You already set up your laptop before the workshop (the **environment** folder, 
    ```
    git clone https://github.com/thanhlecongg/JCRobot.git robot
    cd robot
-   python check.py
+   code .
    ```
-   This creates the file **`robot/.env`** for your key.
-4. Your instructor or TA gives you an **access key**. In the Explorer, open **`robot/.env`**, replace `paste-your-key-here` with your key, and **Save**.
-5. Run `python check.py` again. It says `note access key saved`. Click **+** in the terminal panel to open a NEW terminal, type `cd robot`, and run `python check.py` once more: you must see `note access key found` and `All checks passed`.
+   `code .` opens the **robot** folder in its own VS Code window. **Work in that window from now on**: its terminals
+   already start in the robot folder. If VS Code offers **Reopen in Container** there and the bottom-left already
+   shows **Dev Container**, ignore it.
+4. In the robot window: **Terminal → New Terminal**, run `python check.py`. This creates the file **`.env`** for your key.
+5. Your instructor or TA gives you an **access key**. In the Explorer, open **`.env`**, replace `paste-your-key-here` with your key, and **Save**.
+6. Run `python check.py` again. It says `note access key saved`. Click **+** in the terminal panel to open a NEW terminal and run `python check.py` once more: you must see `note access key found` and `All checks passed`.
 
-**Every new terminal starts in the environment folder. Always type `cd robot` first**, before `codex`, `python run.py`, `python save.py` or `pytest`.
+**After lunch (or after a restart):** Docker Desktop running → VS Code → **File → Open Recent → robot [Dev Container]**.
+
+(Staying in the environment window instead? Then every new terminal starts in the environment folder: always type `cd robot` first, before `codex`, `python run.py`, `python save.py` or `pytest`.)
 
 ## Every day work (inside `robot`)
 | Do this | How |
 |---|---|
-| Go to the project | Terminal → `cd robot` (once per new terminal) |
+| Go to the project | **File → Open Recent → robot [Dev Container]** (terminals there start in the robot folder) |
 | Find a prompt to copy | Open **robot/PROMPTS.md** (Explorer) → copy the prompt the slide names (P1, P2, …) → paste into `codex`, fill the `___` |
 | Start the coding agent | Terminal → `codex` (from the `robot` folder). Type your request and press Enter. It asks you to approve changes: read, then choose Yes or No. Quit with `Ctrl+C` twice (or `/quit`). |
 | Check setup | Terminal → `python check.py` |
