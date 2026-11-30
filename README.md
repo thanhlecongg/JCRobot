@@ -39,7 +39,7 @@ You already set up your laptop before the workshop (the **environment** folder, 
 | HARD tests, 4–8 per sprint | `tests/hard/sprint1/` … `tests/hard/sprint6/` | When your teacher says so: `HARD = [1]`, later `HARD = [1, 2]` … (see `tests/hard/README.md`) |
 | Your own maps | `maps/mine*.txt` | Add a row to `MY_CASES` (prompt **P5**). Write the expected result first. |
 
-Sprint 3 is about tricky tests. Start from the **8 example tricks** in `tests/public/sprint3/` (the first line of each map says what the trick is): pick one, guess, then run it alone with `python run.py tests/public/sprint3/<map>.txt --replay`. Then **make maps of your own that you think will break the robot** (prompt **P8**, or type them yourself). If one breaks it, you found a bug: P9, then P14.
+Sprint 3 is about tricky tests. First, **make maps of your own that you think will break the robot** (prompt **P8**, or type them yourself) and add them to `MY_CASES`. If one breaks it, you found a bug: P9, then P14. Only when all your own tricks are in, set `SPRINT = 3`: that turns on our **8 example tricks** in `tests/public/sprint3/` (the first line of each map says what the trick is). Did you think of them?
 
 Edit `controller.py` **through the agent** (it will ask you to approve changes: read them first). Maps are in `maps/`. Your private key lives in `robot/.env` (Git never uploads this file): never share it, photograph it, or upload it. Save after every good step with `python save.py "what we did"`: a save is your undo button. (`save.py` never saves `.env`.)
 
