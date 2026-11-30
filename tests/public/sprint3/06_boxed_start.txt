@@ -1,0 +1,8 @@
+; sprint3/06_boxed_start (public): Trick: the robot starts boxed in. The only exit is behind it.
+###########
+#.........#
+#.OOO.....#
+#.OS......#
+#.OOO.....#
+#........D#
+###########

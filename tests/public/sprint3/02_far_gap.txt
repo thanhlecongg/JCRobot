@@ -1,0 +1,6 @@
+; sprint3/02_far_gap (public): Trick: D is close, but the only way is the long way round.
+##############
+#S...........#
+#OOOOOOOOOOO.#
+#D...........#
+##############

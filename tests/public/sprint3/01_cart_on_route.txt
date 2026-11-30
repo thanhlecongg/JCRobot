@@ -1,0 +1,6 @@
+; sprint3/01_cart_on_route (public): Trick: something NEW sits on the straight route. A cart (O) is as solid as a wall.
+#########
+#.......#
+#S..O..D#
+#.......#
+#########

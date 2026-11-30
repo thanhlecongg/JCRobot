@@ -1,0 +1,7 @@
+; sprint3/07_one_step (public): Trick: the smallest case. D is one step away, with carts all around.
+########
+#.OOO..#
+#.OSDO.#
+#.OOO..#
+#......#
+########

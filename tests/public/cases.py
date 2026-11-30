@@ -24,14 +24,14 @@ PUBLIC = {
         ("tests/public/sprint2/08_small_maze.txt", True, False, 0),  # A small maze.
     ],
     3: [
-        ("maps/B1.txt", True, False, 0),  # The classic: a cart on the obvious route.
-        ("tests/public/sprint3/02_cart_lane.txt", True, False, 0),  # A row of carts in the middle of the room.
-        ("tests/public/sprint3/03_cart_wall_gap.txt", True, False, 0),  # A line of carts with a gap on the right.
-        ("tests/public/sprint3/04_carts_by_D.txt", True, False, 0),  # Carts next to the destination.
-        ("tests/public/sprint3/05_carts_by_S.txt", True, False, 0),  # Carts next to the start.
-        ("tests/public/sprint3/06_scattered.txt", True, False, 0),  # Carts everywhere.
-        ("tests/public/sprint3/07_cart_in_door.txt", True, False, 0),  # A cart blocks the near door. Use the other one.
-        ("tests/public/sprint3/08_two_carts.txt", True, False, 0),  # Two carts in a corridor.
+        ("tests/public/sprint3/01_cart_on_route.txt", True, False, 0),  # Trick: something NEW sits on the straight route. A cart (O) is as solid as a wall.
+        ("tests/public/sprint3/02_far_gap.txt", True, False, 0),  # Trick: D is close, but the only way is the long way round.
+        ("tests/public/sprint3/03_cart_cup.txt", True, False, 0),  # Trick: the way out leads AWAY from D first.
+        ("tests/public/sprint3/04_pocket.txt", True, False, 0),  # Trick: D hides in a pocket that only opens on the far side.
+        ("tests/public/sprint3/05_blocked_door.txt", True, False, 0),  # Trick: the near door is blocked. Use the other one.
+        ("tests/public/sprint3/06_boxed_start.txt", True, False, 0),  # Trick: the robot starts boxed in. The only exit is behind it.
+        ("tests/public/sprint3/07_one_step.txt", True, False, 0),  # Trick: the smallest case. D is one step away, with carts all around.
+        ("tests/public/sprint3/08_off_route.txt", True, False, 0),  # Trick that does NOT fool it: many carts, none on the short route. A pass is good news too.
     ],
     4: [
         ("maps/B2.txt", True, False, 0),  # The classic: the shortcut goes through R.

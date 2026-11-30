@@ -1,0 +1,9 @@
+; sprint3/03_cart_cup (public): Trick: the way out leads AWAY from D first.
+#############
+#...........#
+#.OOOOOOO...#
+#.O.....O...#
+#.O..S..O..D#
+#.O.....O...#
+#.......O...#
+#############

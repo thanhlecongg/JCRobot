@@ -50,7 +50,7 @@ def main(args):
     save.say(f"  1. Open tests/test_template.py and set  SPRINT = {sprint}  then save the file.")
     save.say("  2. Run the tests:  python -m pytest -q")
     if n == 3:
-        save.say("     (Sprint 3 adds no new feature: the tests should pass. Now make your own tricky maps.)")
+        save.say("     (Some Sprint 3 example tricky tests should fail: replay one, see the trick, fix it.)")
     elif n <= MAX_TEST_SPRINT:
         save.say(f"     (The Sprint {n} tests should fail: that is the part you build next.)")
     save.say("  3. Ask the agent: \"Explain the new controller.py as if I were 14. What does each part do?"

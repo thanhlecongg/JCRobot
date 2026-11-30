@@ -20,9 +20,9 @@ HARD_CASES = {
         ("tests/hard/sprint2/h06_big_maze.txt", True, False, 0),  # A big maze with one way through.
     ],
     3: [
-        ("tests/hard/sprint3/h01_cart_cup.txt", True, False, 0),  # A cup made of carts. The way out is away from the destination.
-        ("tests/hard/sprint3/h02_far_gap.txt", True, False, 0),  # The destination is just below, but the only gap is far away.
-        ("tests/hard/sprint3/h03_pocket.txt", True, False, 0),  # The destination sits in a pocket of carts that opens on the far side.
+        ("tests/hard/sprint3/h01_cart_lane.txt", True, False, 0),  # A row of carts in the middle of the room.
+        ("tests/hard/sprint3/h02_scattered.txt", True, False, 0),  # Carts everywhere.
+        ("tests/hard/sprint3/h03_far_gap_long.txt", True, False, 0),  # The destination is just below, but the only gap is far away.
         ("tests/hard/sprint3/h04_cart_snake.txt", True, False, 0),  # A snake made of carts.
         ("tests/hard/sprint3/h05_three_sides.txt", True, False, 0),  # Carts on three sides of the destination. The open side faces away.
         ("tests/hard/sprint3/h06_cart_maze.txt", True, False, 0),  # A maze made of carts.

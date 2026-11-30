@@ -1,4 +1,4 @@
-; sprint3/06_scattered (public): Carts everywhere.
+; sprint3/h02_scattered (HARD): Carts everywhere.
 ##############
 #S..O.....O..#
 #...O..O.....#

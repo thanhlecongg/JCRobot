@@ -1,0 +1,8 @@
+; sprint3/04_pocket (public): Trick: D hides in a pocket that only opens on the far side.
+############
+#S.........#
+#....OOOO..#
+#....O.D...#
+#....OOOO..#
+#..........#
+############

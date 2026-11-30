@@ -1,0 +1,7 @@
+; sprint3/08_off_route (public): Trick that does NOT fool it: many carts, none on the short route. A pass is good news too.
+############
+#S.........#
+#.OO..OO...#
+#.OO..OO...#
+#.........D#
+############

@@ -1,7 +1,0 @@
-; sprint3/05_carts_by_S (public): Carts next to the start.
-##########
-#SO......#
-#........#
-#.O......#
-#.......D#
-##########

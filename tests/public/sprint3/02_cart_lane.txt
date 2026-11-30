@@ -1,6 +1,0 @@
-; sprint3/02_cart_lane (public): A row of carts in the middle of the room.
-############
-#S.........#
-#..OOOOOO..#
-#.........D#
-############

@@ -1,0 +1,6 @@
+; sprint3/h01_cart_lane (HARD): A row of carts in the middle of the room.
+############
+#S.........#
+#..OOOOOO..#
+#.........D#
+############
