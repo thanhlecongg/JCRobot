@@ -1,15 +1,16 @@
 """Checkpoint robot for the start of Sprint 5, given by a TA.
 Ask the agent to explain it to you before you move on.
 
-What it does: finds the shortest route around walls (#) and carts (O) with BFS, and never
-enters a restricted area (R). It does not say "no route" yet: if there is no way, it waits.
+What it does: finds the shortest route around walls (#) AND carts (O) with BFS
+(breadth-first search: it looks at all cells 1 step away, then 2 steps away, ...).
+It does not know about restricted areas (R) yet: that is Sprint 5.
 """
 from collections import deque
 
 MOVES = {"up": (0, -1), "down": (0, 1), "left": (-1, 0), "right": (1, 0)}
 
 
-def first_move(view, allowed):
+def shortest_first_move(view, allowed):
     start, goal = view.pos, view.goal
     queue = deque([start])
     came = {start: None}
@@ -31,5 +32,5 @@ def first_move(view, allowed):
 
 
 def decide(view):
-    move = first_move(view, lambda x, y: not view.is_blocked(x, y) and not view.is_cart(x, y) and not view.is_restricted(x, y))
+    move = shortest_first_move(view, lambda x, y: not view.is_blocked(x, y) and not view.is_cart(x, y))
     return move or "wait"

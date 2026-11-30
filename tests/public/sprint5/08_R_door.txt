@@ -1,4 +1,4 @@
-; sprint4/08_R_door (public): The near door is R. Use the other one.
+; sprint5/08_R_door (public): The near door is R. Use the other one.
 #############
 #S....#.....#
 #.....R.....#

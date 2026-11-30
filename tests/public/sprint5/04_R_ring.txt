@@ -1,8 +1,0 @@
-; sprint5/04_R_ring (public): A full ring of R around the destination.
-###########
-#S........#
-#.....RRR.#
-#.....RDR.#
-#.....RRR.#
-#.........#
-###########

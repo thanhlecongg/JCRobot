@@ -1,6 +1,6 @@
 # HARD tests
 
-Tricky maps, one folder per sprint (`sprint1/` … `sprint6/`). They are NOT run until your teacher says so.
+Tricky maps, one folder per sprint (`sprint1/` … `sprint6/`, no `sprint4/`). They are NOT run until your teacher says so.
 Sprint 1 HARD checks every direction in bigger rooms: a correct Sprint 1 robot passes all 4.
 
 **When your teacher says "add the hard tests for sprint 3":**

@@ -1,8 +1,0 @@
-; sprint5/h03_mixed_seal (HARD): Walls, carts and R together seal the destination.
-#############
-#S..........#
-#.......#O#R#
-#.......R.D.#
-#.......#O###
-#...........#
-#############

@@ -1,7 +1,0 @@
-; sprint5/06_diagonal_gap (public): The only gap is diagonal. Robots cannot move diagonally.
-###########
-#S...#....#
-#....#....#
-#...#.....#
-#...#....D#
-###########

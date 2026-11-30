@@ -3,7 +3,8 @@ Ask the agent to explain it to you before you move on.
 
 What it does: finds the shortest route around walls (#) AND carts (O) with BFS
 (breadth-first search: it looks at all cells 1 step away, then 2 steps away, ...).
-It ignores restricted areas (R) and never gives up.
+This is a finished Sprint 3 robot: all Sprint 1-3 tests pass. Sprint 4 adds no new
+feature: you fix a bug from your own test table, with evidence.
 """
 from collections import deque
 

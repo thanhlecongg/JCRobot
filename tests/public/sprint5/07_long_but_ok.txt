@@ -1,8 +1,0 @@
-; sprint5/07_long_but_ok (public): A long way round, but there IS a way. Do not give up.
-###############
-#S............#
-#############.#
-#.............#
-#.#############
-#............D#
-###############

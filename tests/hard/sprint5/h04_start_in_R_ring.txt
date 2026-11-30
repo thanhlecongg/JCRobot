@@ -1,8 +1,0 @@
-; sprint5/h04_start_in_R_ring (HARD): The start is inside a ring of R.
-###########
-#.........#
-#..RRR....#
-#..RSR...D#
-#..RRR....#
-#.........#
-###########

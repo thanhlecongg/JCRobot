@@ -1,4 +1,4 @@
-; sprint4/h05_R_wall (HARD): The destination is behind a wall of R.
+; sprint5/h05_R_wall (HARD): The destination is behind a wall of R.
 #############
 #....SR.D...#
 #.....R.....#

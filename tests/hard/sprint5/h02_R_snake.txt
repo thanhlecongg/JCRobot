@@ -1,4 +1,4 @@
-; sprint4/h02_R_snake (HARD): A snake whose walls are R: easy to cut through, not allowed.
+; sprint5/h02_R_snake (HARD): A snake whose walls are R: easy to cut through, not allowed.
 #################
 #S..............#
 #RRRRRRRRRRRRRR.#

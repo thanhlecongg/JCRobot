@@ -65,7 +65,7 @@ Also say which earlier tests could be affected by this change.
 - `controller.py`: the robot's brain, `decide(view)`. This is what we change.
 - `robotlib.py`: the world and rules (do not change unless asked).
 - `maps/`: maps to play with: the classics A1, A2 (empty / walls), B1 (cart), B2–B4 (restricted area, no route), C1–C2 (people walking), and the student's own maps `maps/mine*.txt`.
-- `tests/`: everything the tests use. `tests/public/sprint1/`…`sprint6/`: public test maps, one folder per sprint. `tests/hard/sprint1/`…`sprint6/`: hard test maps the teacher releases sprint by sprint. Each test map's first line says what makes it hard.
+- `tests/`: everything the tests use. `tests/public/sprint1/`…`sprint6/`: public test maps, one folder per sprint (no `sprint4/`: Sprint 4 is about fixing bugs with evidence, with no new feature). `tests/hard/sprint1/`…`sprint6/`: hard test maps the teacher releases sprint by sprint. Each test map's first line says what makes it hard.
 - Map symbols: `#` wall, `.` floor, `S` start, `D` destination, `O` cart, `R` restricted area. A line `person x y dx dy n` = a person who starts at column x, row y and walks n cells in direction (dx, dy), then back, forever.
 - People: `view.people_next` lists where people will be after this step; `view.too_close(x, y)` is True if cell (x, y) would be on a person or right next to one.
 - `tests/test_template.py`: the test table. `SPRINT` turns on the public tests of each sprint (`tests/public/cases.py`), `HARD` turns on the hard tests (`tests/hard/cases.py`), `MY_CASES` holds the student's own maps. The student changes `SPRINT` and `HARD` themselves.

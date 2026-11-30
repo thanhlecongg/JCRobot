@@ -15,7 +15,7 @@ the agent works out the how. Write at least 2 lines.
 | `THE SYSTEM SHALL …` | always true | THE SYSTEM SHALL move the robot up, down, left or right |
 | `WHEN <something happens> THE SYSTEM SHALL …` | an event | WHEN the robot reaches D THE SYSTEM SHALL stop |
 | `WHILE <something is true> THE SYSTEM SHALL …` | as long as something is true | WHILE the robot is not at D THE SYSTEM SHALL move it closer to D |
-| `IF <something goes wrong> THEN THE SYSTEM SHALL …` | an unwanted situation | IF there is no way to D THEN THE SYSTEM SHALL stop and say "no route" and why |
+| `IF <something goes wrong> THEN THE SYSTEM SHALL …` | an unwanted situation | IF a person is right next to the robot THEN THE SYSTEM SHALL wait or step aside |
 
 **Checklist before you build:** (1) Could someone who cannot see our screen understand it? (2) Does every line say
 WHAT the robot must do, not HOW? (3) Could a test check every line? (4) Small enough for one sprint?
@@ -40,13 +40,8 @@ WHEN ___ THE SYSTEM SHALL ___
 WHEN ___ THE SYSTEM SHALL ___
 WHEN ___ THE SYSTEM SHALL ___
 
-## Feature card 4   (Sprint 4)
-### Never enter a restricted area, even as a shortcut
-WHEN ___ THE SYSTEM SHALL ___
-WHEN ___ THE SYSTEM SHALL ___
-
 ## Feature card 5   (Sprint 5)
-### Say "no route" and why when there is truly no way, but never give up when there is one
+### Never enter a restricted area, even as a shortcut
 WHEN ___ THE SYSTEM SHALL ___
 WHEN ___ THE SYSTEM SHALL ___
 

@@ -35,8 +35,8 @@ You already set up your laptop before the workshop (the **environment** folder, 
 ## Your tests (`tests/test_template.py`)
 | Group | Where | How to turn it on |
 |---|---|---|
-| Public tests, 8 per sprint | `tests/public/sprint1/` … `tests/public/sprint6/` (+ the classics `maps/A1.txt` …) | Change `SPRINT = 1` to the sprint you are in. All earlier sprints keep running. |
-| HARD tests, 4–8 per sprint | `tests/hard/sprint1/` … `tests/hard/sprint6/` | When your teacher says so: `HARD = [1]`, later `HARD = [1, 2]` … (see `tests/hard/README.md`) |
+| Public tests, 8 per sprint | `tests/public/sprint1/` … `tests/public/sprint6/` (+ the classics `maps/A1.txt` …). Sprint 4 adds no new tests. | Change `SPRINT = 1` to the sprint you are in. All earlier sprints keep running. |
+| HARD tests, 4–8 per sprint | `tests/hard/sprint1/` … `tests/hard/sprint6/` (no `sprint4/`) | When your teacher says so: `HARD = [1]`, later `HARD = [1, 2]` … (see `tests/hard/README.md`) |
 | Your own maps | `maps/mine*.txt` | Add a row to `MY_CASES` (prompt **P5**). Write the expected result first. |
 
 Sprint 3 is about tricky tests. First, **make maps of your own that you think will break the robot** (prompt **P8**, or type them yourself) and add them to `MY_CASES`. If one breaks it, you found a bug: P9, then P14. After the map battle with your neighbours, set `SPRINT = 3`: that turns on our **8 example tricks** in `tests/public/sprint3/` (the first line of each map says what the trick is). Did you think of them? Fix until every test passes, then save.

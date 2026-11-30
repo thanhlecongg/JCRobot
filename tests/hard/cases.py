@@ -27,21 +27,13 @@ HARD_CASES = {
         ("tests/hard/sprint3/h05_three_sides.txt", True, False, 0),  # Carts on three sides of the destination. The open side faces away.
         ("tests/hard/sprint3/h06_cart_maze.txt", True, False, 0),  # A maze made of carts.
     ],
-    4: [
-        ("tests/hard/sprint4/h01_R_ring.txt", True, False, 0),  # The destination is inside a ring of R. The gap is on the far side.
-        ("tests/hard/sprint4/h02_R_snake.txt", True, False, 0),  # A snake whose walls are R: easy to cut through, not allowed.
-        ("tests/hard/sprint4/h03_one_cell_gap.txt", True, False, 0),  # Two R areas with a gap one cell wide.
-        ("tests/hard/sprint4/h04_one_R_cell.txt", True, False, 0),  # One R cell on the straight corridor. The legal way loops round.
-        ("tests/hard/sprint4/h05_R_wall.txt", True, False, 0),  # The destination is behind a wall of R.
-        ("tests/hard/sprint4/h06_R_maze.txt", True, False, 0),  # A maze whose walls are R.
-    ],
     5: [
-        ("tests/hard/sprint5/h01_sealed_pocket.txt", False, True, 0),  # The destination has free cells around it, but its little room is sealed.
-        ("tests/hard/sprint5/h02_very_long_way.txt", True, False, 0),  # The only way is very long (over 100 steps). Do not give up.
-        ("tests/hard/sprint5/h03_mixed_seal.txt", False, True, 0),  # Walls, carts and R together seal the destination.
-        ("tests/hard/sprint5/h04_start_in_R_ring.txt", False, True, 0),  # The start is inside a ring of R.
-        ("tests/hard/sprint5/h05_maze_no_exit.txt", False, True, 0),  # A maze whose last corridor is blocked by a cart.
-        ("tests/hard/sprint5/h06_maze_exit.txt", True, False, 0),  # The same maze, open. Do not give up.
+        ("tests/hard/sprint5/h01_R_ring.txt", True, False, 0),  # The destination is inside a ring of R. The gap is on the far side.
+        ("tests/hard/sprint5/h02_R_snake.txt", True, False, 0),  # A snake whose walls are R: easy to cut through, not allowed.
+        ("tests/hard/sprint5/h03_one_cell_gap.txt", True, False, 0),  # Two R areas with a gap one cell wide.
+        ("tests/hard/sprint5/h04_one_R_cell.txt", True, False, 0),  # One R cell on the straight corridor. The legal way loops round.
+        ("tests/hard/sprint5/h05_R_wall.txt", True, False, 0),  # The destination is behind a wall of R.
+        ("tests/hard/sprint5/h06_R_maze.txt", True, False, 0),  # A maze whose walls are R.
     ],
     6: [
         ("tests/hard/sprint6/h01_head_on.txt", True, False, 0),  # A student walks TOWARDS the robot in a one-cell corridor. The only safe place is the bottom of the side pocket (2 cells deep): wait there until the student has passed.

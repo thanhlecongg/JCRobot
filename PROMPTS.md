@@ -21,7 +21,6 @@ In plain English: what will this do, which files does it touch, and what could g
 Add a row to MY_CASES in tests/test_template.py: ("maps/mine___.txt", ___). Change nothing else.
   Fill the second ___ with ONE of these:
   Delivers            -> True, False, 0
-  Says "no route"     -> False, True, 0
   Several rows? List them all in one prompt.
 (Public and HARD tests need no prompt: YOU change SPRINT = ___ or HARD = [___] at the top of tests/test_template.py and save.)
 
@@ -51,14 +50,11 @@ On ___ I expected ___. Instead: ___. Before changing anything, tell me the likel
 Example: On tests/hard/sprint2/h01_cup.txt I expected DELIVERED. Instead: TIMED OUT (robot did not finish) in 200 steps.
 Where to copy "Instead" from: the pytest line that starts with FAILED, the words after "AssertionError:".
 
-## P10 · Sprint 4 Build: restricted areas
-Implement feature card 4 in controller.py. R cells are restricted areas: the robot must never enter one, even as a shortcut. view.is_restricted(x, y) tells you if a cell is restricted. Keep earlier tests passing. Do ONLY this. Run the tests, then explain what you changed.
+## P10 · Sprint 5 Build: restricted areas
+Implement feature card 5 in controller.py. R cells are restricted areas: the robot must never enter one, even as a shortcut. view.is_restricted(x, y) tells you if a cell is restricted. Keep earlier tests passing. Do ONLY this. Run the tests, then explain what you changed.
 
-## P11 · Sprint 4 Check (Ask)
+## P11 · Sprint 5 Check (Ask)
 Would the robot ever enter a restricted area if it were the only way? Do not edit any file.
-
-## P12 · Sprint 5 Build: no route
-Implement feature card 5 in controller.py. If there is no route that avoids walls, obstacles and restricted cells, return "no_route" and use view.say() to explain why. Keep earlier tests passing. Do ONLY this. Run the tests, then explain what you changed.
 
 ## P13 · Sprint 6 Build: walking students
 New feature: on maps C1 and C2 students walk around. The robot must never end a step on a person or right next to one (up, down, left, right). The helper view.too_close(x, y) says if a cell would be too close after this step; view.people_next lists where people will be. Before each step, if it would be too close, wait or step aside. Keep all earlier tests passing. Do ONLY this. Run the tests, then explain what you changed.

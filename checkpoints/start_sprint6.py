@@ -1,8 +1,9 @@
 """Checkpoint robot for the start of Sprint 6, given by a TA.
 Ask the agent to explain it to you before you move on.
 
-What it does: avoids walls (#), carts (O) and restricted areas (R). If there is no allowed
-route, it says why (view.say) and returns "no_route". It does not know about people yet.
+What it does: finds the shortest route around walls (#) and carts (O) with BFS, and never
+enters a restricted area (R). If there is no allowed way, it waits. It does not know about
+people yet: that is Sprint 6.
 """
 from collections import deque
 
@@ -32,7 +33,4 @@ def first_move(view, allowed):
 
 def decide(view):
     move = first_move(view, lambda x, y: not view.is_blocked(x, y) and not view.is_cart(x, y) and not view.is_restricted(x, y))
-    if move is None:
-        view.say(f"No allowed route from {view.pos} to {view.goal}: walls, obstacles and restricted areas block every way.")
-        return "no_route"
-    return move
+    return move or "wait"

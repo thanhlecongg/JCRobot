@@ -10,7 +10,7 @@ import sys
 
 import save
 
-FIRST, LAST = 2, 7
+FIRST, LAST = 2, 6
 MAX_TEST_SPRINT = 6   # tests/test_template.py has public tests for Sprints 1-6
 
 
@@ -51,6 +51,8 @@ def main(args):
     save.say("  2. Run the tests:  python -m pytest -q")
     if n == 3:
         save.say("     (Make your own tricky maps first. After the map battle, SPRINT = 3: some of our example tricks should fail.)")
+    elif n == 4:
+        save.say("     (Sprint 4 adds no new tests: all tests should pass. Pick a bug from your own test table and fix it.)")
     elif n <= MAX_TEST_SPRINT:
         save.say(f"     (The Sprint {n} tests should fail: that is the part you build next.)")
     save.say("  3. Ask the agent: \"Explain the new controller.py as if I were 14. What does each part do?"

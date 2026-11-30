@@ -1,7 +1,0 @@
-; sprint5/03_sealed_by_carts (public): Carts seal the destination in.
-###########
-#S........#
-#......OOO#
-#......OD.#
-#......OOO#
-###########

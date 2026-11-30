@@ -1,4 +1,4 @@
-; sprint4/07_R_and_carts (public): Carts and R together.
+; sprint5/07_R_and_carts (public): Carts and R together.
 #############
 #S...O......#
 #....O.RRR..#

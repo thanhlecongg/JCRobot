@@ -1,6 +1,0 @@
-; sprint5/05_start_boxed (public): The START is boxed in.
-###########
-####......#
-#S#.......#
-###......D#
-###########

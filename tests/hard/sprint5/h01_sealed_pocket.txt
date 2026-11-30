@@ -1,7 +1,0 @@
-; sprint5/h01_sealed_pocket (HARD): The destination has free cells around it, but its little room is sealed.
-##############
-#S...........#
-#........#####
-#........#D..#
-#........#...#
-##############

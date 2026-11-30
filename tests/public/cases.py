@@ -33,25 +33,15 @@ PUBLIC = {
         ("tests/public/sprint3/07_one_step.txt", True, False, 0),  # Trick: the smallest case. D is one step away, with carts all around.
         ("tests/public/sprint3/08_off_route.txt", True, False, 0),  # Trick that does NOT fool it: many carts, none on the short route. A pass is good news too.
     ],
-    4: [
-        ("maps/B2.txt", True, False, 0),  # The classic: the shortcut goes through R.
-        ("tests/public/sprint4/02_R_strip.txt", True, False, 0),  # A strip of R with a gap at the bottom.
-        ("tests/public/sprint4/03_R_block.txt", True, False, 0),  # A block of R in the middle.
-        ("tests/public/sprint4/04_R_by_D.txt", True, False, 0),  # R on three sides of the destination.
-        ("tests/public/sprint4/05_R_by_S.txt", True, False, 0),  # R right next to the start.
-        ("tests/public/sprint4/06_R_corridor.txt", True, False, 0),  # The short corridor is all R. Take the long one.
-        ("tests/public/sprint4/07_R_and_carts.txt", True, False, 0),  # Carts and R together.
-        ("tests/public/sprint4/08_R_door.txt", True, False, 0),  # The near door is R. Use the other one.
-    ],
     5: [
-        ("maps/B3.txt", False, True, 0),  # The classic: the destination is walled off.
-        ("maps/B4.txt", False, True, 0),  # The classic: the only route goes through R.
-        ("tests/public/sprint5/03_sealed_by_carts.txt", False, True, 0),  # Carts seal the destination in.
-        ("tests/public/sprint5/04_R_ring.txt", False, True, 0),  # A full ring of R around the destination.
-        ("tests/public/sprint5/05_start_boxed.txt", False, True, 0),  # The START is boxed in.
-        ("tests/public/sprint5/06_diagonal_gap.txt", False, True, 0),  # The only gap is diagonal. Robots cannot move diagonally.
-        ("tests/public/sprint5/07_long_but_ok.txt", True, False, 0),  # A long way round, but there IS a way. Do not give up.
-        ("tests/public/sprint5/08_R_shortcut_ok.txt", True, False, 0),  # The short way is R, the long way is fine. Do not give up: this catches a robot that says no route as soon as the short way is blocked.
+        ("maps/B2.txt", True, False, 0),  # The classic: the shortcut goes through R.
+        ("tests/public/sprint5/02_R_strip.txt", True, False, 0),  # A strip of R with a gap at the bottom.
+        ("tests/public/sprint5/03_R_block.txt", True, False, 0),  # A block of R in the middle.
+        ("tests/public/sprint5/04_R_by_D.txt", True, False, 0),  # R on three sides of the destination.
+        ("tests/public/sprint5/05_R_by_S.txt", True, False, 0),  # R right next to the start.
+        ("tests/public/sprint5/06_R_corridor.txt", True, False, 0),  # The short corridor is all R. Take the long one.
+        ("tests/public/sprint5/07_R_and_carts.txt", True, False, 0),  # Carts and R together.
+        ("tests/public/sprint5/08_R_door.txt", True, False, 0),  # The near door is R. Use the other one.
     ],
     6: [
         ("maps/C1.txt", True, False, 0),  # The classic: a student crosses the corridor.
