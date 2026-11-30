@@ -6,7 +6,7 @@ your card, so write it carefully.
 
 ## How to write a feature card
 A feature card is written exactly like a requirement in **Kiro**'s `requirements.md` (Kiro is AWS's spec-driven AI
-coding tool): the requirement as a heading (already written below), then one line per requirement, each in one of the
+coding tool): a first line (the `###` heading, already written below) that says the purpose of the card, then one line per requirement, each in one of the
 four **EARS** shapes (Easy Approach to Requirements Syntax). Say **what** the robot must do, not **how** to do it:
 the agent works out the how. Write at least 2 lines.
 
