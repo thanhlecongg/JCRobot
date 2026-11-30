@@ -49,7 +49,9 @@ def main(args):
     save.say("Done! Next steps:")
     save.say(f"  1. Open tests/test_template.py and set  SPRINT = {sprint}  then save the file.")
     save.say("  2. Run the tests:  python -m pytest -q")
-    if n <= MAX_TEST_SPRINT:
+    if n == 3:
+        save.say("     (Sprint 3 adds no new feature: the tests should pass. Now make your own tricky maps.)")
+    elif n <= MAX_TEST_SPRINT:
         save.say(f"     (The Sprint {n} tests should fail: that is the part you build next.)")
     save.say("  3. Ask the agent: \"Explain the new controller.py as if I were 14. What does each part do?"
              " Do not edit any file.\"  Make sure you BOTH understand it before you move on.")

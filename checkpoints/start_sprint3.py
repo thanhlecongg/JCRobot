@@ -1,9 +1,10 @@
 """Checkpoint robot for the start of Sprint 3, given by a TA.
 Ask the agent to explain it to you before you move on.
 
-What it does: finds the shortest route around WALLS (#) with a search called BFS
-(breadth-first search: it looks at all cells 1 step away, then 2 steps away, ...).
-It does not know about carts (O) or restricted areas (R) yet.
+What it does: finds the shortest route around anything that blocks the way (walls #, and
+carts O too) with a search called BFS (breadth-first search: it looks at all cells 1 step
+away, then 2 steps away, ...). This is a finished Sprint 2 robot. It ignores restricted
+areas (R) and never gives up. Sprint 3 is about testing it with your own tricky maps.
 """
 from collections import deque
 
@@ -32,5 +33,5 @@ def shortest_first_move(view, allowed):
 
 
 def decide(view):
-    move = shortest_first_move(view, lambda x, y: view.cell(x, y) != "#")
+    move = shortest_first_move(view, lambda x, y: not view.is_blocked(x, y))
     return move or "wait"
