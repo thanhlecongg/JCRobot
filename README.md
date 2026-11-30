@@ -41,6 +41,8 @@ You already set up your laptop before the workshop (the **environment** folder, 
 
 Sprint 3 is about tricky tests. First, **make maps of your own that you think will break the robot** (prompt **P8**, or type them yourself) and add them to `MY_CASES`. If one breaks it, you found a bug: P9, then P14. After the map battle with your neighbours, set `SPRINT = 3`: that turns on our **8 example tricks** in `tests/public/sprint3/` (the first line of each map says what the trick is). Did you think of them? Fix until every test passes, then save.
 
+Sprint 4 is about fixing bugs with evidence. Every robot has different bugs, so use the same steps for each one: find a failing test, run it alone with `--replay`, send **P9** and write the cause in ONE sentence, send **P14** for the smallest fix of that cause, then re-run ALL tests. Write it in the Bug log in DESIGN.md.
+
 Edit `controller.py` **through the agent** (it will ask you to approve changes: read them first). Maps are in `maps/`. Your private key lives in `robot/.env` (Git never uploads this file): never share it, photograph it, or upload it. Save after every good step with `python save.py "what we did"`: a save is your undo button. (`save.py` never saves `.env`.)
 
 ## Other ways to open it

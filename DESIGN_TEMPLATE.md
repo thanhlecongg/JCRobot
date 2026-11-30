@@ -1,8 +1,9 @@
-# DESIGN.md — Our delivery robot  (Pair: ______________)
+# DESIGN.md — Our delivery robot  (Team: ______________)
 **Robot name:** ______________
 
-Copy this file to DESIGN.md at the start of Sprint 1. Each sprint YOU write one feature card. The agent builds from
-your card, so write it carefully.
+Copy this file to DESIGN.md at the start of Sprint 1. In Sprints 1, 2, 5 and 6 YOU write one feature card; the agent
+builds from your card, so write it carefully. Sprints 3 and 4 have no card: you fill in the test table (Sprint 3)
+and the bug log (Sprint 4) at the bottom.
 
 ## How to write a feature card
 A feature card is written exactly like a requirement in **Kiro**'s `requirements.md` (Kiro is AWS's spec-driven AI
@@ -51,10 +52,15 @@ WHEN ___ THE SYSTEM SHALL ___
 WHEN ___ THE SYSTEM SHALL ___
 
 ---
-## Our test table (our OWN maps; write EXPECTED before you run)
+## Our test table (Sprint 3: our OWN maps; write EXPECTED before you run; always a way to D)
 | # | Map | Expected | Predicted? | Pass? | Why (one line) |
 |---|---|---|---|---|---|
 | 1 | maps/mine1.txt | | | | |
+
+## Bug log (Sprint 4: one row per bug you fixed)
+| # | Failing test | Cause, in one sentence (about the robot) | Fix | All tests re-run? |
+|---|---|---|---|---|
+| 1 | | | | |
 
 ## Known limits (update as you go)
 - ...
