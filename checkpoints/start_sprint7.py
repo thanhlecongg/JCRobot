@@ -32,7 +32,7 @@ def first_move(view, allowed):
 
 
 def decide(view):
-    allowed = lambda x, y: not view.is_blocked(x, y) and not view.is_restricted(x, y)  # noqa: E731
+    allowed = lambda x, y: not view.is_blocked(x, y) and not view.is_cart(x, y) and not view.is_restricted(x, y)  # noqa: E731
     planned = first_move(view, allowed)
     if planned is None:
         view.say("No allowed route: walls, obstacles and restricted areas block every way.")

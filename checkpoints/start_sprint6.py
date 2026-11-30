@@ -31,7 +31,7 @@ def first_move(view, allowed):
 
 
 def decide(view):
-    move = first_move(view, lambda x, y: not view.is_blocked(x, y) and not view.is_restricted(x, y))
+    move = first_move(view, lambda x, y: not view.is_blocked(x, y) and not view.is_cart(x, y) and not view.is_restricted(x, y))
     if move is None:
         view.say(f"No allowed route from {view.pos} to {view.goal}: walls, obstacles and restricted areas block every way.")
         return "no_route"

@@ -251,8 +251,12 @@ class View:
         return "#"
 
     def is_blocked(self, x, y):
-        """True for walls and obstacles (the robot cannot enter)."""
-        return self.cell(x, y) in "#O"
+        """True for walls (#): the robot cannot enter."""
+        return self.cell(x, y) == "#"
+
+    def is_cart(self, x, y):
+        """True for a parked cart (O): the robot cannot enter it either."""
+        return self.cell(x, y) == "O"
 
     def is_restricted(self, x, y):
         """True for restricted areas (the robot can enter but must not)."""
@@ -356,7 +360,7 @@ def run_delivery(map_path, decide, max_steps=200, record=False, verbose=False, s
             raise ValueError(f"controller returned {action!r}; expected one of {list(MOVES) + [GIVE_UP]}")
         dx, dy = MOVES[action]
         nxt = (pos[0] + dx, pos[1] + dy)
-        if view.is_blocked(*nxt):
+        if view.is_blocked(*nxt) or view.is_cart(*nxt):
             res.bumps += 1
         else:
             pos = nxt

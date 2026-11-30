@@ -33,5 +33,5 @@ def shortest_first_move(view, allowed):
 
 
 def decide(view):
-    move = shortest_first_move(view, lambda x, y: view.cell(x, y) != "#")
+    move = shortest_first_move(view, lambda x, y: not view.is_blocked(x, y))
     return move or "wait"

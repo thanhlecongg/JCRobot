@@ -32,5 +32,5 @@ def shortest_first_move(view, allowed):
 
 
 def decide(view):
-    move = shortest_first_move(view, lambda x, y: not view.is_blocked(x, y))
+    move = shortest_first_move(view, lambda x, y: not view.is_blocked(x, y) and not view.is_cart(x, y))
     return move or "wait"
