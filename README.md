@@ -15,7 +15,7 @@ You already set up your laptop before the workshop (the **environment** folder, 
 4. Your instructor or TA gives you an **access key**. In the Explorer, open **`robot/.env`**, replace `paste-your-key-here` with your key, and **Save**.
 5. Run `python check.py` again. It says `note access key saved`. Click **+** in the terminal panel to open a NEW terminal, type `cd robot`, and run `python check.py` once more: you must see `note access key found` and `All checks passed`.
 
-**Every new terminal starts in the environment folder. Always type `cd robot` first**, before `codex`, `python run.py` or `pytest`.
+**Every new terminal starts in the environment folder. Always type `cd robot` first**, before `codex`, `python run.py`, `python save.py` or `pytest`.
 
 ## Every day work (inside `robot`)
 | Do this | How |
@@ -26,9 +26,11 @@ You already set up your laptop before the workshop (the **environment** folder, 
 | Check setup | Terminal → `python check.py` |
 | Run a map | Terminal → `python run.py maps/A1.txt --replay` (GIF appears in `robot/out/`; click it to watch) |
 | Run all tests | Terminal → `python -m pytest -q` |
+| Save (after every good step) | Terminal → `python save.py "what we did"` (see all saves: `python save.py --list`) |
 | See what the agent changed | Source Control icon (left bar) → the **robot** repository → click a file to see the difference |
-| Undo a change | Source Control → ... Discard Changes (or ask a TA) |
-| Save a checkpoint | Source Control → type the feature name → **Commit** |
+| Undo one file's change | Source Control → right-click the file → **Discard Changes** (or ask a TA) |
+| Throw away everything since the last save | Terminal → `python save.py --back` (type `YES`; a TA can still get it back) |
+| Stuck at a dead end | Ask a TA. Together you may run `python checkpoint.py N` (N = the sprint you want to start): it saves your robot, then gives you a working one |
 
 ## Your tests (`tests/test_template.py`)
 | Group | Where | How to turn it on |
@@ -39,7 +41,7 @@ You already set up your laptop before the workshop (the **environment** folder, 
 
 From Sprint 3 on: **make maps of your own that you think will break the robot** (prompt **P8**, or type them yourself). If one breaks it, you found a bug: P9, then P14.
 
-Edit `controller.py` **through the agent** (it will ask you to approve changes: read them first). Maps are in `maps/`. Your private key lives in `robot/.env` (Git never uploads this file): never share it, photograph it, or upload it. Commit after every good step: a commit is your undo button.
+Edit `controller.py` **through the agent** (it will ask you to approve changes: read them first). Maps are in `maps/`. Your private key lives in `robot/.env` (Git never uploads this file): never share it, photograph it, or upload it. Save after every good step with `python save.py "what we did"`: a save is your undo button. (`save.py` never saves `.env`.)
 
 ## Other ways to open it
 - **No environment folder?** Clone or download this repository anywhere, open the folder itself in VS Code and choose **Reopen in Container** (it has its own `.devcontainer`). The key goes in the same `.env` file; run `python check.py` as above.

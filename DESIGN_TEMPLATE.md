@@ -1,17 +1,21 @@
 # DESIGN.md — Our delivery robot  (Pair: ______________)
+**Robot name:** ______________
 
 Copy this file to DESIGN.md at the start of Sprint 1. Each sprint YOU write one feature card: your teacher gives the
 **purpose** (already written below) and shows how in Sprint 1. The agent builds from your card, so write it carefully.
 
+**How much to write:** Card 1 MUST have the **Story**, **2 Rules** and **Not yet** (the other parts are bonus).
+From card 2 on, a **short card** is enough: **1 rule**, **1 tricky example** and **Not yet**. Short and clear beats long.
+
 ## How to write a feature card
-| Part | How to write it | Example (Sprint 1) |
-|---|---|---|
-| **Story** | `As a ___, I want the robot to ___, so that ___.` | As a hungry student waiting at D, I want the robot to come to me in an empty room, so that I get my lunch while it is warm. |
-| **Who else is affected** | People around the robot, not only the customer. | People in the room the robot drives through. |
-| **Rules** | 2–4 lines, each ONE sentence in one of these shapes: `The robot must …` · `When …, the robot must …` · `If …, then the robot must …` (or `must not`). | When the robot is not at D, it must move one cell closer to D. |
-| **Examples** | 2 lines: `Given <a map>, when the robot starts, then <what happens>`. One normal, one tricky. | Given D above and to the LEFT of S, when the robot starts, then it reaches D. |
-| **Not yet** | What this card does NOT cover (so the agent does not build it now). | Walls inside the room, carts, restricted areas, people, "no route". |
-| **How we check** | The tests that must pass + "we can explain it" + "committed". | `SPRINT = 1`: all 8 tests pass. |
+| Part | Card 1 | Card 2+ (short card) | How to write it | Example (Sprint 1) |
+|---|---|---|---|---|
+| **Story** | MUST | bonus | `As a ___, I want the robot to ___, so that ___.` | As a hungry student waiting at D, I want the robot to come to me in an empty room, so that I get my lunch while it is warm. |
+| **Who else is affected** | bonus | bonus | People around the robot, not only the customer. | People in the room the robot drives through. |
+| **Rules** | MUST: 2 | MUST: 1 | Each ONE sentence in one of these shapes: `The robot must …` · `When …, the robot must …` · `If …, then the robot must …` (or `must not`). | When the robot is not at D, it must move one cell closer to D. |
+| **Examples** | bonus | MUST: 1 tricky | `Given <a map>, when the robot starts, then <what happens>`. One normal, one tricky. | Given D above and to the LEFT of S, when the robot starts, then it reaches D. |
+| **Not yet** | MUST | MUST | What this card does NOT cover (so the agent does not build it now). | Walls inside the room, carts, restricted areas, people, "no route". |
+| **How we check** | bonus | bonus | The tests that must pass + "we can explain it" + "saved" (`python save.py`). | `SPRINT = 1`: all 8 tests pass. |
 
 **Checklist before you build:** (1) Could someone who cannot see our screen build it from this card? (2) Is every rule
 one sentence that a test could prove true or false? (3) One normal and one tricky example? (4) Does "Not yet" stop the
@@ -36,7 +40,7 @@ The robot must ...
 - Given ..., when the robot starts, then ...
 - Given ..., when the robot starts, then ...
 **Not yet:** ...
-**How we check:** `SPRINT = 1`: ... · we can explain it · committed.
+**How we check:** `SPRINT = 1`: ... · we can explain it · saved (`python save.py "Sprint 1 done"`).
 **Our prediction (before we build):** ...
 **Retro (1 line):** Next time we will tell the agent differently: ...
 

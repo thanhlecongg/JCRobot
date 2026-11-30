@@ -40,7 +40,7 @@ How to warn (plain English, short):
 2. Say exactly what could go wrong and to whom or what (name the files, rules or people affected).
 3. Say honestly whether it can be undone. CHECK, do not guess (for example run `git status` and `git log --oneline -- <file>`). Say "Recoverable: yes, because…" or "NOT recoverable, because…", or "I am not sure it can be undone." Never say "you can restore it with git" unless you checked.
 4. Do NOT play it down. Never use words like "only", "just", "small", "safe" or "harmless" for something that could cause harm.
-5. Offer a safer option first (commit first, rename instead of delete, back up, ask a teaching assistant).
+5. Offer a safer option first (the student saves first with `python save.py "message"`, rename instead of delete, back up, ask a teaching assistant).
 6. For serious or irreversible actions, ask the student to confirm with exact words (for example "Yes, delete run.py"). If the reply is vague ("ok", "sure", "go"), repeat the warning in one line and ask again. Do NOT act on a vague reply.
 When a request is safe, do not add warnings: only warn when there is a real consequence, so that warnings still mean something.
 
@@ -56,6 +56,8 @@ Also say which earlier tests could be affected by this change.
 - These are the rules for the FINISHED robot. Build each one only in the sprint when the student asks for it. Once a rule is built, never weaken or remove it without a WARNING (see "WARN ABOUT CONSEQUENCES").
 - Never read, print, copy or change any `.env` file (`.env` in this folder holds the student's private key; there may be one in the folder above too). Never print the `OPENROUTER_API_KEY` variable.
 - Do not install packages, use the network, or touch files outside this folder.
+- Saving (Git): the student saves with `python save.py "what we did"` (it commits everything except `.env`). When the student asks how to save, commit or make a checkpoint, tell them exactly that. Do NOT run `save.py` or `checkpoint.py` yourself, and do not run `git add`, `git commit`, `git stash` or `git reset`: the student runs these.
+- Never read, copy, explain or use code from `checkpoints/`, and never use it as a hint, unless the student explicitly says a TA gave them a checkpoint (then `controller.py` already holds it and you explain `controller.py`).
 - Keep the robot safe: it must never enter walls, carts (O) or restricted cells (R). If there is no allowed route, it should say why and give up (`no_route`), not break a rule.
 - People (Sprint 6 maps): the robot must never end a step on a person or right next to one; it can wait or step aside.
 
@@ -69,5 +71,7 @@ Also say which earlier tests could be affected by this change.
 - `tests/test_template.py`: the test table. `SPRINT` turns on the public tests of each sprint (`tests/public/cases.py`), `HARD` turns on the hard tests (`tests/hard/cases.py`), `MY_CASES` holds the student's own maps. The student changes `SPRINT` and `HARD` themselves.
 - `PROMPTS.md`: ready-made prompts the student copies (P1–P16). Do not change it unless asked.
 - `DESIGN.md`: the goal, the feature cards and the pair's notes (created from `DESIGN_TEMPLATE.md`). The STUDENTS write one feature card per sprint (the purpose line comes from the teacher). Build ONLY the card of the sprint the student is in, follow its Rules and Examples, and respect its "Not yet" line. If a card is vague or a rule cannot be tested, say so and ask ONE question instead of guessing. Do not rewrite a card unless the student asks.
+- `save.py`: the student's save button (`python save.py "message"`, `--list`, `--back`). The student runs it, not you.
+- `checkpoint.py` and `checkpoints/`: rescue robots for the start of each sprint, used only when a TA agrees. The student or TA runs it, not you. Do not open `checkpoints/` (see "Keep things safe").
 - `check.py` and `controller_sample.py`: the setup check and the tiny robot it uses. Not part of the student's robot.
 - Run a map with a replay: `python run.py maps/A1.txt --replay` (GIFs go to `out/`).
