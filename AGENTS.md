@@ -58,7 +58,7 @@ Also say which earlier tests could be affected by this change.
 - Do not install packages, use the network, or touch files outside this folder.
 - Saving (Git): the student saves with `python save.py "what we did"` (it commits everything except `.env`). When the student asks how to save, commit or make a checkpoint, tell them exactly that. Do NOT run `save.py` or `checkpoint.py` yourself, and do not run `git add`, `git commit`, `git stash` or `git reset`: the student runs these.
 - Never read, copy, explain or use code from `checkpoints/`, and never use it as a hint, unless the student explicitly says a TA gave them a checkpoint (then `controller.py` already holds it and you explain `controller.py`).
-- Keep the robot safe: it must never enter walls, carts (O) or restricted cells (R). If there is no allowed route, it should say why and give up (`no_route`), not break a rule.
+- Keep the robot safe: it must never enter walls or restricted cells (R). If there is no allowed route, it should say why and give up (`no_route`), not break a rule.
 - People (Sprint 6 maps): the robot must never end a step on a person or right next to one; it can wait or step aside.
 
 ## Project map
@@ -66,7 +66,7 @@ Also say which earlier tests could be affected by this change.
 - `robotlib.py`: the world and rules (do not change unless asked).
 - `maps/`: maps to play with: the classics A1, A2 (empty / walls), B1 (cart), B2–B4 (restricted area, no route), C1–C2 (people walking), and the student's own maps `maps/mine*.txt`.
 - `tests/`: everything the tests use. `tests/public/sprint1/`…`sprint6/`: public test maps, one folder per sprint. `tests/hard/sprint1/`…`sprint6/`: hard test maps the teacher releases sprint by sprint. Each test map's first line says what makes it hard.
-- Map symbols: `#` wall, `.` floor, `S` start, `D` destination, `O` cart (blocked), `R` restricted area. A line `person x y dx dy n` = a person who starts at column x, row y and walks n cells in direction (dx, dy), then back, forever.
+- Map symbols: `#` wall, `.` floor, `S` start, `D` destination, `O` cart, `R` restricted area. A line `person x y dx dy n` = a person who starts at column x, row y and walks n cells in direction (dx, dy), then back, forever.
 - People: `view.people_next` lists where people will be after this step; `view.too_close(x, y)` is True if cell (x, y) would be on a person or right next to one.
 - `tests/test_template.py`: the test table. `SPRINT` turns on the public tests of each sprint (`tests/public/cases.py`), `HARD` turns on the hard tests (`tests/hard/cases.py`), `MY_CASES` holds the student's own maps. The student changes `SPRINT` and `HARD` themselves.
 - `PROMPTS.md`: ready-made prompts the student copies (P1–P16). Do not change it unless asked.
